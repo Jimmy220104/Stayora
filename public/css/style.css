@@ -1,0 +1,166 @@
+body{
+    font-family: "Plus Jakarta Sans", sans-serif !important;
+    display: flex ;
+    flex-direction: column;
+    min-height: 100vh;
+}
+.container{
+    flex: 1;
+}
+ 
+ /* navbar */
+ .navbar{
+    height: 5rem;
+    background-color: white;
+ }
+ .fa-compass{
+    color: #fe424d;
+    font-size: 2rem;
+ }
+ .nav-link{
+    color:black !important; 
+ }
+ /* footer */
+ .f-info-links a{
+   text-decoration: none;
+   color: black;
+ }
+
+ .f-info-links a:hover {
+  text-decoration: underline;
+}
+
+.f-info-links,
+.f-info-socials, .f-info-brand{
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.f-info-socials i {
+  font-size: 1.2rem;
+  margin-right: 1rem;
+}
+.f-info {
+  text-align: center;
+  height: 8rem;
+  background-color: #ebebeb;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: space-evenly;
+
+}
+/* cards */
+.listing-card {
+  border: none !important;
+  margin-bottom: 2rem;
+}
+
+.card-img-top {
+  border-radius: 1rem !important;
+   width: 100% !important; 
+   object-fit: cover !important;
+}
+
+.card-body {
+  padding: 0 !important;
+}
+
+.card-text p {
+  font-weight: 400 !important;
+}
+.listing-link{
+  text-decoration: none;
+  display:block;
+  height:100%;
+}
+
+/* card effect */
+.card-img-overlay{
+  opacity: 0;
+}
+.card-img-overlay:hover{
+  opacity: 0.2;
+  background-color:   white;
+}
+/* new page */
+.add-btn{
+  background-color: #fe424d !important;
+  border: none !important;
+}
+
+/* edit page */
+.edit-btn{
+  background-color: #fe424d !important;
+  border: none !important;
+}
+
+/* show page */
+.show-img{
+  height: 30vh;
+}
+.btns{
+  display: flex;
+}
+.show-card{
+  padding-left: 0;
+  padding-right: 0;
+}
+
+/* for google map  */
+#map{
+    height: 400px;
+    width: 80vh;
+}
+
+/* home/index page */
+#filters{
+        display: flex;
+        flex-wrap: wrap;
+    }
+    .filter{
+        text-align: center;
+        margin-top: 2rem;
+        margin-right: 2rem ;
+        opacity: 0.7;
+    }
+    .filter:hover{
+        opacity: 1;
+        cursor: pointer;
+    }
+    .filter p{
+        font-size: 0.8rem;
+    }
+
+    /* home/navbar page */
+.search-btn{
+    background-color: #fe424d;
+    color: #fff;
+    padding: 0 1rem 0 1rem;
+    border-radius: 25px;
+
+  }
+  .search-btn:hover{
+    background-color: #fe424d;
+    color: #fff;
+  }
+  .search-btn i{
+    display: inline;
+    margin-right: 0.3rem;
+  }
+  .search-inp{
+    border-radius: 25px;
+    font-size: 1rem;
+    padding: 0.5rem 3rem 0.5rem 3rem;
+  }
+
+  /* myBooking */
+  .booking{
+    width: 80px; 
+    height: 60px; 
+    object-fit: cover; 
+    border-radius: 8px; 
+    margin-right: 16px;
+  }
